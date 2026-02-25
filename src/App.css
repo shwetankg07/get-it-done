@@ -1,0 +1,117 @@
+.app {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: 'Georgia', serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #f4a261;
+  letter-spacing: 0.03em;
+}
+
+.card {
+  background: #1e1e2e;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.quote {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.author {
+  color: #a0aec0;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.loading {
+  color: #a0aec0;
+  font-style: italic;
+  margin-bottom: 2rem;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+button {
+  padding: 0.6rem 1.4rem;
+  border-radius: 10px;
+  border: 2px solid #f4a261;
+  background: transparent;
+  color: #f4a261;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #f4a261;
+  color: #1e1e2e;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+button.liked {
+  background: #f4a261;
+  color: #1e1e2e;
+}
+
+.liked-section {
+  margin-top: 2.5rem;
+  text-align: left;
+}
+
+.liked-section h2 {
+  font-size: 1.1rem;
+  color: #f4a261;
+  margin-bottom: 1rem;
+}
+
+.liked-section ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.liked-section li {
+  background: #1e1e2e;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.liked-section li span {
+  color: #e2e8f0;
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.liked-section li small {
+  color: #a0aec0;
+  font-size: 0.85rem;
+}
